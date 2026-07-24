@@ -11,7 +11,22 @@
 
 <body>
   <main>
-    <h1>Entre com sua conta!</h1>
+    <form action="">
+      <header>
+        <h1>Entre com sua conta!</h1>
+      </header>
+      <fieldset>
+        <label for="name">E-mail:</label>
+        <input type="email" name="email" id="email" autocomplete="email" required>
+      </fieldset>
+      <fieldset>
+        <label for="name">Senha:</label>
+        <input type="password" name="password" id="password" autocomplete="new-password" required>
+      </fieldset>
+      <footer>
+        <button type="submit">Entrar</button>
+      </footer>
+    </form>
   </main>
 </body>
 
