@@ -3,3 +3,18 @@ body {
   font-family: system-ui, sans-serif;
   color: white;
 }
+
+a {
+  color: aqua;
+}
+
+.container {
+  display: grid;
+  grid-template-columns: 1fr auto;
+
+  aside {
+    border-left: 1px solid currentColor;
+    padding: 1rem;
+    max-width: 248px;
+  }
+}

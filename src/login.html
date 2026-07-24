@@ -10,8 +10,30 @@
 </head>
 
 <body>
+  <header>
+    <nav>
+      <a href="./index.html">Voltar ao Início</a>
+    </nav>
+  </header>
+
   <main>
-    <h1>Entre com sua conta!</h1>
+    <form action="">
+      <header>
+        <h1>Entre com sua conta!</h1>
+      </header>
+      <fieldset>
+        <label for="name">E-mail:</label>
+        <input type="email" name="email" id="email" autocomplete="email" required>
+      </fieldset>
+      <fieldset>
+        <label for="name">Senha:</label>
+        <input type="password" name="password" id="password" autocomplete="new-password" required>
+      </fieldset>
+      <footer>
+        <button type="submit">Entrar</button>
+        <p>Ainda não tem uma conta? <a href="./cadastro.html">Cadastre-se</a></p>
+      </footer>
+    </form>
   </main>
 </body>
 
