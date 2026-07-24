@@ -3,3 +3,7 @@ body {
   font-family: system-ui, sans-serif;
   color: white;
 }
+
+a {
+  color: aqua;
+}
