@@ -11,11 +11,30 @@
 
 <body>
   <main>
-    <h1>Crie sua conta!</h1>
-
-    Lorem ipsum dolor sit amet, consectetur adipisicing elit. Fuga quaerat iusto hic eveniet? Esse a aspernatur
-    temporibus
-    mollitia, sit maxime officia non amet, placeat quisquam ducimus magni tempore, inventore dolorum.
+    <form action="">
+      <header>
+        <h1>Crie sua conta!</h1>
+      </header>
+      <fieldset>
+        <label for="name">Nome:</label>
+        <input type="text" name="name" id="name" autocomplete="name" required>
+      </fieldset>
+      <fieldset>
+        <label for="name">E-mail:</label>
+        <input type="email" name="email" id="email" autocomplete="email" required>
+      </fieldset>
+      <fieldset>
+        <label for="name">Senha:</label>
+        <input type="password" name="password" id="password" autocomplete="new-password" required>
+      </fieldset>
+      <fieldset>
+        <label for="name">Confirmar Senha:</label>
+        <input type="password" name="confirm-password" id="confirm-password" required>
+      </fieldset>
+      <footer>
+        <button type="submit">Cadastrar</button>
+      </footer>
+    </form>
   </main>
 </body>
 
